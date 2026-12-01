@@ -2,8 +2,6 @@ pluginManagement {
     repositories {
         google()
         maven { url = uri("https://googleapis.com") }
-        mavenCentral()
-        gradlePluginPortal()
     }
 }
 dependencyResolutionManagement {
@@ -11,7 +9,6 @@ dependencyResolutionManagement {
     repositories {
         google()
         maven { url = uri("https://googleapis.com") }
-        mavenCentral()
     }
 }
 rootProject.name = "Pipe3DBuilder"
